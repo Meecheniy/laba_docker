@@ -1,0 +1,2 @@
+deb http://ftp.fi.debian.org/debian stable main contrib non-free non-free-firmware
+deb-src http://ftp.fi.debian.org/debian stable main contrib non-free non-free-firmware
